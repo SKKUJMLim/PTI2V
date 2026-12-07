@@ -31,7 +31,7 @@ start = timeit.default_timer()
 
 # PARAMETER SETTINGS
 BATCH_SIZE = 1
-GPU = "4"
+GPU = os.environ.get("CUDA_VISIBLE_DEVICES", "2")
 # set path to save outputs
 root_dir = "/data/hfn5052/img2vid-zero/cvpr24/show/UCF"
 # set path to UCF101 dataset

@@ -1,0 +1,36 @@
+{
+  "repository": "https://github.com/merlresearch/TI2V-Zero",
+  "revision": "4a89bef542d573cff15a61444d6a013bb7af7e61",
+  "patches": [
+    "diffusion.py: package-relative util import only; no sampling changes"
+  ],
+  "files": {
+    "autoencoder.py": {
+      "upstream_sha256": "ffdb2e481aa1953fe9ec0503451035ee271a7b5ac4d303b6b1aacf5f074923c5",
+      "local_sha256": "ffdb2e481aa1953fe9ec0503451035ee271a7b5ac4d303b6b1aacf5f074923c5"
+    },
+    "unet_sd.py": {
+      "upstream_sha256": "6f0c2a56cd2e4eba7ea6ca5981bc9966fb8202e1e29d844bc386e8a0feb29ed0",
+      "local_sha256": "6f0c2a56cd2e4eba7ea6ca5981bc9966fb8202e1e29d844bc386e8a0feb29ed0"
+    },
+    "diffusion.py": {
+      "upstream_sha256": "cd3846906364e455ced07a93f16a74d6e142a90e3138546f773118c1cb2a8d6a",
+      "local_sha256": "60930c5f8231530faaf891a532852bbcbde0b34458d0deaaf6ab6659c1fa105c"
+    },
+    "util.py": {
+      "upstream_sha256": "0f857ced8c0ac483de8da69b618db1ad934caf3bce5a74c32662a073b39329dd",
+      "local_sha256": "0f857ced8c0ac483de8da69b618db1ad934caf3bce5a74c32662a073b39329dd"
+    },
+    "LICENSE.md": {
+      "upstream_sha256": "db1a87ba81e885b6bb82971964ab4e202463cde2ac4003571bc5a857d577e4a3",
+      "local_sha256": "db1a87ba81e885b6bb82971964ab4e202463cde2ac4003571bc5a857d577e4a3"
+    },
+    "clip_encoder.py": {
+      "upstream_file": "modelscope_t2v.py",
+      "upstream_class": "FrozenOpenCLIPEmbedder",
+      "upstream_sha256": "45d98e792458acb88ec87207d1da6b6278b71d8b5d4ada63fb58f2504b2afa1b",
+      "local_sha256": "53b7abfad9e7fb903c075e8d876f2dc569c1f813c1284ddeed906d68f3850903",
+      "patch": "exact class extraction; registry/framework imports omitted"
+    }
+  }
+}

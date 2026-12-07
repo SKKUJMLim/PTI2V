@@ -8,3 +8,8 @@ weights/
 example-*
 *.pyc
 *.pdf
+.venv/
+.upstream-ti2v-zero/
+runs/
+weights-download.log
+world-validation.log

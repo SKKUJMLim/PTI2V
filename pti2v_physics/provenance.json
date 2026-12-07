@@ -1,0 +1,6 @@
+{
+  "source": "/home/jm.lim/VideoREPA/inference/st_jepa_score.py",
+  "sha256": "288bd6dccb1638a48f2bc383370d4c7f8dc20ca8289b6087915f64e1ff0ae57c",
+  "method": "normalized-st-jepa-score-v1",
+  "modified": false
+}

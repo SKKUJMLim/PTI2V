@@ -1,0 +1,20 @@
+# Isolated modern inference environment; original requirements.txt retained.
+torch==2.6.0
+torchvision==0.21.0
+numpy==1.26.4
+einops==0.7.0
+imageio==2.31.2
+imageio-ffmpeg==0.6.0
+Pillow==10.2.0
+open_clip_torch==2.24.0
+opencv-python-headless==4.9.0.80
+huggingface-hub==0.36.0
+timm==0.9.16
+tqdm
+scipy
+matplotlib
+safetensors
+# Used only to deserialize metadata in the pinned original VAE checkpoint.
+pytorch-lightning==2.5.0.post0
+torchmetrics==1.6.3
+lightning-utilities==0.14.3

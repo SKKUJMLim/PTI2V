@@ -9,6 +9,10 @@
 # Demo for TI2V-Zero
 
 import os
+
+# Select the physical GPU before importing or initializing CUDA.
+os.environ.setdefault("CUDA_VISIBLE_DEVICES", "2")
+
 from copy import deepcopy
 
 import imageio
@@ -28,8 +32,7 @@ print(torch.cuda.is_available())
 print("Num GPUs available: ", torch.cuda.device_count())
 
 # PARAMETER SETTINGS
-# Choose your GPU device
-os.environ["CUDA_VISIBLE_DEVICES"] = "1"
+# Override CUDA_VISIBLE_DEVICES in the launch environment if needed.
 
 # Text input examples
 # input = "A mesmerizing display of the northern lights in the Arctic."

@@ -1,0 +1,73 @@
+{
+  "state": "implementation_validated",
+  "cpu_tests": {
+    "passed": 5,
+    "command": ".venv/bin/python -m unittest discover -s tests -v",
+    "checks": [
+      "native DDIM identity/output/RNG parity",
+      "zero hook bypass",
+      "corrected clean estimate uses original DDIM equation",
+      "analytical versus recomputed gradient and directional derivative",
+      "temporal normalization and spectrum decomposition"
+    ]
+  },
+  "renderer": "MP4/contact-sheet/HTML smoke test passed",
+  "gpu2_real_world_encoder_test": {
+    "state": "passed",
+    "real_world_encoder": true,
+    "decoder": "tiny differentiable decoder, not pretrained ModelScope VAE",
+    "context_preserved": true,
+    "rng_preserved": true,
+    "relative_correction_rms": 0.009999996051192284,
+    "energy_before": 2.4822047840609383,
+    "energy_after": 2.4713092141349278,
+    "seconds": 19.929010441992432
+  },
+  "native_model_generation": {
+    "state": "passed",
+    "folder": "runs/native_validation",
+    "frames": 2,
+    "purpose": "native integration validation;not physical-quality evaluation",
+    "zero_guidance_output_and_rng_exact": true,
+    "baseline_guidance_rng_matched": true,
+    "initial_frame_preserved": true,
+    "completed_updates": 5,
+    "steps": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "results": {
+      "baseline": {
+        "seconds": 9.456848859990714,
+        "peak_gpu_allocated_bytes": 6626229760,
+        "video": "runs/native_validation/baseline/video.mp4",
+        "video_sha256": "7724520e843b4c8154055ea516e840dc9d847a33e36d07680304df10648f8868"
+      },
+      "zero_guidance": {
+        "seconds": 9.192353538004681,
+        "peak_gpu_allocated_bytes": 6626229760,
+        "video": "runs/native_validation/zero_guidance/video.mp4",
+        "video_sha256": "7724520e843b4c8154055ea516e840dc9d847a33e36d07680304df10648f8868"
+      },
+      "physical_guidance": {
+        "seconds": 107.67564846100868,
+        "peak_gpu_allocated_bytes": 9374500864,
+        "video": "runs/native_validation/physical_guidance/video.mp4",
+        "video_sha256": "35517a8e17ab6f7312ddb738fae71c245b600e907a1fb175780f79baaa08ee56"
+      }
+    },
+    "source_and_result_hashes_verified": true,
+    "comparison_artifacts": [
+      "comparison.mp4",
+      "frames.jpg",
+      "index.html"
+    ],
+    "full16_frame_benchmark_completed": false
+  },
+  "physical_quality_evaluated": false,
+  "checked_at_utc": "2026-12-04T02:31:27.941491+00:00",
+  "checkpoint_compatibility": "Pinned original VAE uses legacy Lightning metadata; strict tensor load with explicit original weights_only=False behavior."
+}
